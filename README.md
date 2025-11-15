@@ -1,2 +1,3 @@
-# CPE201A_Angel
-This repository is only for CPE201A
+This repository is created for the course CPE201A.
+This file was edited locally using Git.
+
